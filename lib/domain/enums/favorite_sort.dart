@@ -1,0 +1,9 @@
+enum FavoriteSort {
+  name,
+  status;
+}
+
+
+
+
+
